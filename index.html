@@ -6,8 +6,41 @@
         <title>deveb.co</title>
         <link rel="stylesheet" href="style.css" />
     </head>
-    <body>
-        <canvas></canvas>
+    <body class="overflow-x-hidden">
+        <div class="landing w-full h-[200vh] font-[font1]">
+            <div class="sticky top-0 left-0">
+                <div
+                    class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
+                >
+                    <h1
+                        class="absolute left-1/2 -translate-x-1/2 heading text-6xl font-[font3] font-semibold"
+                    >
+                        Design.Development.Branding
+                    </h1>
+
+                    <div
+                        class="opacity-0 absolute subheading text-center left-1/2 top-0 -translate-y-1/2 -translate-x-1/2"
+                    >
+                        <p class="text-3xl pb-10 opacity-40 font-[font3]">
+                            Who we are
+                        </p>
+                        <h2
+                            class="text-5xl text-center whitespace-nowrap flex flex-col gap-5 font-[font3] font-[600]"
+                        >
+                            <span class="block">
+                                A creative agency with solid expertise</span
+                            >
+
+                            <span class="block"
+                                >in design & web development.</span
+                            >
+                        </h2>
+                    </div>
+                </div>
+                <canvas class="z-[-1]"></canvas>
+            </div>
+        </div>
+        <div class="h-screen w-full"></div>
         <script type="module" src="./main.js"></script>
     </body>
 </html>
