@@ -12,3 +12,16 @@
     font-family: font3;
     src: url("./fonts/eafabf029ad39a43-s.p.woff2");
 }
+
+@keyframes marquee {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.marquee-content {
+    animation: marquee 6s linear infinite;
+}

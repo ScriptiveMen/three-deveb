@@ -88,6 +88,26 @@ tl2.to(
 );
 
 tl2.to(
+    ".logo-svg",
+    {
+        opacity: 0,
+        y: -30,
+        ease: "power2.inOut",
+    },
+    "a",
+);
+
+tl2.to(
+    ".animate-menu",
+    {
+        opacity: 0,
+        y: -30,
+        ease: "power2.inOut",
+    },
+    "a",
+);
+
+tl2.to(
     ".subheading",
     {
         opacity: 1,
@@ -95,6 +115,16 @@ tl2.to(
         ease: "power2.inOut",
     },
     0.5,
+);
+
+tl2.to(
+    ".logo-text",
+    {
+        opacity: 1,
+        y: -30,
+        ease: "power2.inOut",
+    },
+    "a",
 );
 
 const timer = new THREE.Timer();
